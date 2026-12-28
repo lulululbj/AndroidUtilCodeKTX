@@ -153,7 +153,7 @@
     "stylelint": "^10.0.1",
     "stylelint-config-twbs-bootstrap": "^0.3.1",
     "terser": "^3.17.0",
-    "vnu-jar": "18.11.5"
+    "vnu-jar": "26.12.22"
   },
   "engines": {
     "node": ">=8"
